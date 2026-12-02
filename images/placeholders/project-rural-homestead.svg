@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#EDE7DC"/>
+  <!-- Orchard Grid Lines -->
+  <g stroke="#161819" stroke-opacity="0.06" stroke-width="1">
+    <circle cx="150" cy="540" r="65" fill="#748A76" fill-opacity="0.2"/>
+    <circle cx="1050" cy="530" r="75" fill="#748A76" fill-opacity="0.2"/>
+    <line x1="0" y1="635" x2="1200" y2="635" stroke="#161819" stroke-opacity="0.4" stroke-width="1.6"/>
+  </g>
+
+  <!-- Main Gable House Body -->
+  <polygon points="240,390 480,210 720,390 720,635 240,635" fill="#F8F5EE" stroke="#161819" stroke-width="1.8"/>
+  <!-- Pitched Terracotta Roof -->
+  <polygon points="205,395 480,185 755,395 725,418 480,232 235,418" fill="#B55D3D" stroke="#161819" stroke-width="1.8"/>
+  <!-- Chimney -->
+  <rect x="575" y="195" width="42" height="95" fill="#232628" stroke="#161819" stroke-width="1.5"/>
+
+  <!-- Side Living Wing -->
+  <rect x="720" y="425" width="260" height="210" fill="#E3DBCC" stroke="#161819" stroke-width="1.8"/>
+  <polygon points="720,425 850,340 995,425" fill="#9E4B2D" stroke="#161819" stroke-width="1.6"/>
+
+  <!-- Porch & Large Arched/Vertical Openings -->
+  <rect x="305" y="445" width="140" height="190" fill="#1D262B" stroke="#161819" stroke-width="1.5"/>
+  <rect x="495" y="445" width="160" height="130" fill="#1D262B" stroke="#161819" stroke-width="1.5"/>
+  <line x1="575" y1="445" x2="575" y2="575" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="775" y="465" width="150" height="125" fill="#1D262B" stroke="#161819" stroke-width="1.5"/>
+
+  <!-- Loft Window -->
+  <polygon points="435,345 480,305 525,345 525,390 435,390" fill="#1D262B" stroke="#161819" stroke-width="1.4"/>
+
+  <!-- Timber Porch Columns -->
+  <rect x="720" y="425" width="12" height="210" fill="#7D5236"/>
+  <rect x="968" y="425" width="12" height="210" fill="#7D5236"/>
+
+  <!-- Title Block -->
+  <rect x="64" y="756" width="1072" height="84" fill="#F4F0E8" fill-opacity="0.94" stroke="#161819" stroke-width="1.2"/>
+  <line x1="760" y1="756" x2="760" y2="840" stroke="#161819" stroke-width="1.2"/>
+  <line x1="960" y1="756" x2="960" y2="840" stroke="#161819" stroke-width="1.2"/>
+  <text x="90" y="790" font-family="monospace" font-size="14" fill="#B55D3D" letter-spacing="3">PLACEHOLDER SAVREMENA TRADICIJA · 06</text>
+  <text x="90" y="820" font-family="sans-serif" font-size="22" font-weight="600" fill="#161819">Porodično imanje — Dvovodni krov i trem</text>
+  <text x="784" y="790" font-family="monospace" font-size="13" fill="#5E5B55">POVRŠINA</text>
+  <text x="784" y="818" font-family="monospace" font-size="18" font-weight="700" fill="#161819">210 m² BRGP</text>
+  <text x="984" y="790" font-family="monospace" font-size="13" fill="#5E5B55">BIRO</text>
+  <text x="984" y="818" font-family="monospace" font-size="15" font-weight="700" fill="#161819">MASTER PROJEKT</text>
+</svg>

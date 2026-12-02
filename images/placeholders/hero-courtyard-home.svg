@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <pattern id="axogrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" stroke="#161819" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#EFEAE0"/>
+  <rect width="1200" height="900" fill="url(#axogrid)"/>
+
+  <!-- Isometric Base Site -->
+  <polygon points="600,170 1020,395 600,620 180,395" fill="#E3DBCC" stroke="#161819" stroke-width="1.5"/>
+  <polygon points="180,395 600,620 600,655 180,430" fill="#CFC5B2" stroke="#161819" stroke-width="1.5"/>
+  <polygon points="600,620 1020,395 1020,430 600,655" fill="#BEB39D" stroke="#161819" stroke-width="1.5"/>
+
+  <!-- Courtyard Pool / Garden -->
+  <polygon points="600,340 725,408 600,475 475,408" fill="#4E685B" fill-opacity="0.35" stroke="#161819" stroke-width="1.2"/>
+  <polygon points="565,375 635,412 565,450 495,412" fill="#3B5B66" fill-opacity="0.45"/>
+
+  <!-- Left Wing (Pitched Roof Family Zone) -->
+  <polygon points="280,365 480,258 480,350 280,458" fill="#D5CCB9" stroke="#161819" stroke-width="1.5"/>
+  <polygon points="480,258 585,315 585,408 480,350" fill="#EAE3D5" stroke="#161819" stroke-width="1.5"/>
+  <!-- Roof Pitch -->
+  <polygon points="265,365 480,248 595,310 380,427" fill="#B55D3D" stroke="#161819" stroke-width="1.6"/>
+  <polygon points="265,365 380,427 380,335" fill="#9E4B2D" stroke="#161819" stroke-width="1.5"/>
+
+  <!-- Right Wing (Two-Storey Living Block) -->
+  <polygon points="590,235 840,370 840,480 590,345" fill="#F7F4ED" stroke="#161819" stroke-width="1.6"/>
+  <polygon points="840,370 925,324 925,434 840,480" fill="#CFC5B2" stroke="#161819" stroke-width="1.6"/>
+  <polygon points="590,235 675,189 925,324 840,370" fill="#232628" stroke="#161819" stroke-width="1.6"/>
+
+  <!-- Panoramic Window Slits -->
+  <polygon points="635,288 795,375 795,435 635,348" fill="#1F272B" stroke="#161819" stroke-width="1.2"/>
+  <line x1="690" y1="318" x2="690" y2="378" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+  <line x1="742" y1="346" x2="742" y2="406" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+
+  <!-- Front Connecting Gallery -->
+  <polygon points="435,455 600,545 735,472 570,382" fill="#F7F4ED" stroke="#161819" stroke-width="1.5"/>
+  <polygon points="435,455 600,545 600,585 435,495" fill="#1F272B" stroke="#161819" stroke-width="1.5"/>
+  <polygon points="600,545 735,472 735,512 600,585" fill="#B55D3D" fill-opacity="0.85" stroke="#161819" stroke-width="1.5"/>
+
+  <!-- Axonometric Axis Lines -->
+  <line x1="600" y1="110" x2="600" y2="170" stroke="#B55D3D" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="600" cy="110" r="5" fill="#B55D3D"/>
+
+  <!-- Title Block -->
+  <rect x="64" y="756" width="1072" height="84" fill="#F4F0E8" fill-opacity="0.92" stroke="#161819" stroke-width="1.2"/>
+  <line x1="760" y1="756" x2="760" y2="840" stroke="#161819" stroke-width="1.2"/>
+  <line x1="960" y1="756" x2="960" y2="840" stroke="#161819" stroke-width="1.2"/>
+  <text x="90" y="790" font-family="monospace" font-size="14" fill="#B55D3D" letter-spacing="3">PLACEHOLDER AKSONOMETRIJA · 03</text>
+  <text x="90" y="820" font-family="sans-serif" font-size="22" font-weight="600" fill="#161819">Atrijumska porodična kuća — Prostorna dispozicija</text>
+  <text x="784" y="790" font-family="monospace" font-size="13" fill="#5E5B55">TIPOLOGIJA</text>
+  <text x="784" y="818" font-family="monospace" font-size="18" font-weight="700" fill="#161819">P+1 · ATRIJUM</text>
+  <text x="984" y="790" font-family="monospace" font-size="13" fill="#5E5B55">BIRO</text>
+  <text x="984" y="818" font-family="monospace" font-size="15" font-weight="700" fill="#161819">MASTER PROJEKT</text>
+</svg>

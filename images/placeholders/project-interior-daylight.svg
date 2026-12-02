@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#1B1D1F"/>
+  <!-- Daylight Beam Rays -->
+  <polygon points="620,130 980,130 700,660 220,660" fill="#F4F0E8" fill-opacity="0.06"/>
+  <polygon points="720,130 940,130 740,660 440,660" fill="#D4896B" fill-opacity="0.08"/>
+
+  <!-- Section Cut Structural Walls & Slabs -->
+  <rect x="140" y="130" width="920" height="530" stroke="#F4F0E8" stroke-width="2" fill="none"/>
+  <!-- Thick Cut Roof & Floor Slabs -->
+  <rect x="140" y="130" width="920" height="28" fill="#F4F0E8"/>
+  <rect x="140" y="632" width="920" height="28" fill="#F4F0E8"/>
+  <!-- Gallery Mezzanine Slab -->
+  <rect x="140" y="385" width="440" height="22" fill="#B55D3D"/>
+
+  <!-- Double-Height Glazed Window Wall -->
+  <rect x="980" y="158" width="80" height="474" fill="#2A3439" stroke="#F4F0E8" stroke-width="1.2"/>
+  <line x1="980" y1="315" x2="1060" y2="315" stroke="#F4F0E8" stroke-opacity="0.45"/>
+  <line x1="980" y1="470" x2="1060" y2="470" stroke="#F4F0E8" stroke-opacity="0.45"/>
+
+  <!-- Architectural Staircase Section -->
+  <path d="M510 632 L510 600 L550 600 L550 568 L590 568 L590 536 L630 536 L630 504 L670 504 L670 472 L710 472 L710 440 L750 440 L750 407 L580 407" stroke="#F4F0E8" stroke-width="2.2" fill="none"/>
+  <line x1="510" y1="575" x2="750" y2="380" stroke="#B55D3D" stroke-width="2"/>
+
+  <!-- Mezzanine Railing & Doors -->
+  <line x1="160" y1="335" x2="580" y2="335" stroke="#F4F0E8" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="210" y="210" width="95" height="175" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="360" y="210" width="95" height="175" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+
+  <!-- Ground Living Furniture Outline -->
+  <rect x="210" y="575" width="190" height="57" fill="#2D3033" stroke="#F4F0E8" stroke-opacity="0.45"/>
+  <circle cx="800" cy="545" r="32" stroke="#D4896B" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- Sun Angle Callout -->
+  <path d="M770 230 A 90 90 0 0 1 835 280" stroke="#D4896B" stroke-width="1.4" fill="none"/>
+  <text x="845" y="255" font-family="monospace" font-size="14" fill="#D4896B">48° SUNCE</text>
+
+  <!-- Title Block -->
+  <rect x="64" y="756" width="1072" height="84" fill="#161819" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="760" y1="756" x2="760" y2="840" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="960" y1="756" x2="960" y2="840" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="90" y="790" font-family="monospace" font-size="14" fill="#D4896B" letter-spacing="3">PLACEHOLDER PROSTORNI PRESEK · 07</text>
+  <text x="90" y="820" font-family="sans-serif" font-size="22" font-weight="600" fill="#F4F0E8">Dvostruka visina dnevne zone &amp; galerija</text>
+  <text x="784" y="790" font-family="monospace" font-size="13" fill="#9E998F">PRESEK</text>
+  <text x="784" y="818" font-family="monospace" font-size="18" font-weight="700" fill="#F4F0E8">B — B'</text>
+  <text x="984" y="790" font-family="monospace" font-size="13" fill="#9E998F">BIRO</text>
+  <text x="984" y="818" font-family="monospace" font-size="15" font-weight="700" fill="#F4F0E8">MASTER PROJEKT</text>
+</svg>

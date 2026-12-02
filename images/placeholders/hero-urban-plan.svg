@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <pattern id="ugrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#F4F0E8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#181B1D"/>
+  <rect width="1200" height="900" fill="url(#ugrid)"/>
+
+  <!-- Topographic Contours -->
+  <g stroke="#F4F0E8" stroke-opacity="0.14" stroke-width="1.2" fill="none">
+    <path d="M-40 160 C240 110 420 260 720 190 C940 140 1090 210 1240 175"/>
+    <path d="M-40 240 C260 190 450 340 760 265 C960 215 1100 280 1240 250"/>
+    <path d="M-40 620 C220 570 480 710 790 640 C990 595 1110 660 1240 630"/>
+  </g>
+
+  <!-- Urban Masterplan Arterial Grid -->
+  <path d="M0 390 L1200 310" stroke="#F4F0E8" stroke-opacity="0.3" stroke-width="26"/>
+  <path d="M0 390 L1200 310" stroke="#181B1D" stroke-width="2" stroke-dasharray="14 10"/>
+  <path d="M470 0 L590 900" stroke="#F4F0E8" stroke-opacity="0.25" stroke-width="22"/>
+  <path d="M840 0 L910 900" stroke="#F4F0E8" stroke-opacity="0.16" stroke-width="14"/>
+
+  <!-- Green Urban Corridor / Park -->
+  <path d="M120 120 L420 100 L445 335 L140 355 Z" fill="#465D4E" fill-opacity="0.35" stroke="#84A48E" stroke-width="1.5"/>
+  <circle cx="220" cy="210" r="24" fill="#84A48E" fill-opacity="0.45" stroke="#84A48E"/>
+  <circle cx="290" cy="255" r="30" fill="#84A48E" fill-opacity="0.45" stroke="#84A48E"/>
+  <circle cx="360" cy="185" r="20" fill="#84A48E" fill-opacity="0.45" stroke="#84A48E"/>
+
+  <!-- Urban Zoning Blocks (Terracotta & Limestone Masses) -->
+  <g>
+    <!-- Block A: Courtyard Residential -->
+    <polygon points="560,110 785,95 805,295 580,310" fill="#2A2F32" stroke="#F4F0E8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <polygon points="620,160 730,152 740,245 630,253" fill="#181B1D" stroke="#B55D3D" stroke-width="1.5"/>
+    <rect x="655" y="185" width="46" height="40" fill="#B55D3D" fill-opacity="0.6"/>
+
+    <!-- Block B: Mixed Urban Axis -->
+    <polygon points="150,420 480,398 510,635 180,655" fill="#B55D3D" fill-opacity="0.22" stroke="#B55D3D" stroke-width="1.8"/>
+    <rect x="195" y="455" width="110" height="65" fill="#F4F0E8" fill-opacity="0.88" transform="rotate(-3.5 195 455)"/>
+    <rect x="335" y="445" width="110" height="65" fill="#F4F0E8" fill-opacity="0.88" transform="rotate(-3.5 335 445)"/>
+    <rect x="210" y="545" width="235" height="58" fill="#B55D3D" fill-opacity="0.85" transform="rotate(-3.5 210 545)"/>
+
+    <!-- Block C: Family Parcel Subdivision -->
+    <polygon points="605,390 830,375 860,660 635,675" fill="#25292C" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <line x1="620" y1="485" x2="840" y2="470" stroke="#F4F0E8" stroke-opacity="0.25" stroke-dasharray="6 4"/>
+    <line x1="630" y1="580" x2="850" y2="565" stroke="#F4F0E8" stroke-opacity="0.25" stroke-dasharray="6 4"/>
+    <rect x="660" y="415" width="90" height="46" fill="#D8D0C2" transform="rotate(-3.5 660 415)"/>
+    <rect x="670" y="510" width="110" height="46" fill="#D8D0C2" transform="rotate(-3.5 670 510)"/>
+    <rect x="680" y="605" width="95" height="46" fill="#B55D3D" transform="rotate(-3.5 680 605)"/>
+
+    <!-- Block D: Public Plaza -->
+    <polygon points="900,360 1110,345 1135,640 925,655" fill="#222629" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="1015" cy="500" r="62" stroke="#B55D3D" stroke-width="1.6" stroke-dasharray="6 4"/>
+    <circle cx="1015" cy="500" r="22" fill="#B55D3D"/>
+  </g>
+
+  <!-- North Compass -->
+  <g transform="translate(1070,150)">
+    <circle cx="0" cy="0" r="44" stroke="#F4F0E8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <polygon points="0,-34 10,10 0,2 -10,10" fill="#B55D3D"/>
+    <text x="-6" y="-48" font-family="monospace" font-size="16" fill="#F4F0E8">N</text>
+  </g>
+
+  <!-- Title Block -->
+  <rect x="64" y="756" width="1072" height="84" fill="#161819" fill-opacity="0.92" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="760" y1="756" x2="760" y2="840" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="960" y1="756" x2="960" y2="840" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="90" y="790" font-family="monospace" font-size="14" fill="#D4896B" letter-spacing="3">PLACEHOLDER URBANISTIČKI PLAN · 02</text>
+  <text x="90" y="820" font-family="sans-serif" font-size="22" font-weight="600" fill="#F4F0E8">Plan detaljne regulacije &amp; porodična zona</text>
+  <text x="784" y="790" font-family="monospace" font-size="13" fill="#9E998F">RAZMERA</text>
+  <text x="784" y="818" font-family="monospace" font-size="18" font-weight="700" fill="#F4F0E8">R 1 : 1000</text>
+  <text x="984" y="790" font-family="monospace" font-size="13" fill="#9E998F">BIRO</text>
+  <text x="984" y="818" font-family="monospace" font-size="15" font-weight="700" fill="#F4F0E8">MASTER PROJEKT</text>
+</svg>
