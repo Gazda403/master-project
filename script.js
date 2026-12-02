@@ -1,6 +1,53 @@
 'use strict';
 
 (function () {
+  /* ── ARCHITECTURAL WOW PRELOADER ── */
+  const preloader = document.getElementById('preloader');
+  const preloaderBar = document.getElementById('preloaderBar');
+  const preloaderPct = document.getElementById('preloaderPct');
+
+  if (preloader) {
+    let dismissed = false;
+
+    function finishPreloader() {
+      if (dismissed) return;
+      dismissed = true;
+      if (preloaderBar) preloaderBar.style.width = '100%';
+      if (preloaderPct) preloaderPct.textContent = '100%';
+
+      preloader.classList.add('is-opening');
+      document.body.style.overflow = '';
+
+      setTimeout(() => {
+        preloader.classList.add('is-done');
+      }, 920);
+    }
+
+    document.body.style.overflow = 'hidden';
+    const duration = 1450;
+    const startTime = performance.now();
+
+    function tickPreloader(now) {
+      if (dismissed) return;
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 2.6);
+      const pct = Math.round(eased * 100);
+
+      if (preloaderBar) preloaderBar.style.width = pct + '%';
+      if (preloaderPct) preloaderPct.textContent = String(pct).padStart(3, '0') + '%';
+
+      if (progress < 1) {
+        requestAnimationFrame(tickPreloader);
+      } else {
+        setTimeout(finishPreloader, 180);
+      }
+    }
+
+    requestAnimationFrame(tickPreloader);
+    preloader.addEventListener('click', finishPreloader);
+    setTimeout(finishPreloader, 2600);
+  }
+
   /* ── STATE & TRANSLATIONS ── */
   let currentLang = 'sr';
 

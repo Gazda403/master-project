@@ -14,9 +14,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
+  <!-- ARCHITECTURAL BLUEPRINT PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__panel preloader__panel--left"></div>
+    <div class="preloader__panel preloader__panel--right"></div>
+
+    <div class="preloader__corners">
+      <span class="preloader__corner preloader__corner--tl">MP &mdash; 2015</span>
+      <span class="preloader__corner preloader__corner--tr">R 1 : 100</span>
+      <span class="preloader__corner preloader__corner--bl">JASMINA JOVANOV PR</span>
+      <span class="preloader__corner preloader__corner--br" id="preloaderSkipHint">KLIKNI ZA PRESKOK</span>
+    </div>
+
+    <div class="preloader__stage">
+      <svg class="preloader__svg" viewBox="0 0 260 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Drafting Axis & Compass Arc -->
+        <line class="draw-axis" pathLength="100" x1="10" y1="118" x2="250" y2="118" stroke="#F4F0E8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle class="draw-arc" pathLength="100" cx="195" cy="42" r="24" stroke="#B55D3D" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <!-- Ground Volume -->
+        <rect class="draw-main" pathLength="100" x="38" y="72" width="166" height="46" stroke="#F4F0E8" stroke-width="1.6"/>
+        <!-- Upper Cantilever Volume -->
+        <rect class="draw-upper" pathLength="100" x="62" y="38" width="118" height="34" stroke="#F4F0E8" stroke-width="1.6"/>
+        <!-- Roof Overhang -->
+        <line class="draw-roof" pathLength="100" x1="50" y1="36" x2="192" y2="36" stroke="#D4896B" stroke-width="3"/>
+        <!-- Terracotta Core / Chimney -->
+        <rect class="draw-accent" pathLength="100" x="150" y="18" width="14" height="54" fill="#B55D3D" fill-opacity="0.28" stroke="#D4896B" stroke-width="1.4"/>
+        <!-- Glazing Mullions -->
+        <line class="draw-detail" pathLength="100" x1="88" y1="72" x2="88" y2="118" stroke="#F4F0E8" stroke-opacity="0.5" stroke-width="1"/>
+        <line class="draw-detail" pathLength="100" x1="120" y1="72" x2="120" y2="118" stroke="#F4F0E8" stroke-opacity="0.5" stroke-width="1"/>
+        <line class="draw-detail" pathLength="100" x1="104" y1="38" x2="104" y2="72" stroke="#F4F0E8" stroke-opacity="0.5" stroke-width="1"/>
+      </svg>
+
+      <div class="preloader__brand">
+        <span class="preloader__title">MASTER PROJEKT</span>
+        <span class="preloader__sub">Arhitektura &amp; Urbanizam &middot; Od 2015.</span>
+      </div>
+
+      <div class="preloader__meter">
+        <div class="preloader__bar">
+          <div class="preloader__bar-fill" id="preloaderBar"></div>
+        </div>
+        <div class="preloader__meta">
+          <span>PRIPREMA PROJEKTNE TABLE</span>
+          <span class="preloader__pct" id="preloaderPct">000%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <a class="skip-link" href="#glavni-sadrzaj" data-i18n="skip">Preskoči na sadržaj</a>
 
   <!-- TOP DRAFTING NAVIGATION -->
@@ -880,6 +928,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=1" defer></script>
+  <script src="script.js?v=2" defer></script>
 </body>
 </html>
